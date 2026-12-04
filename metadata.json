@@ -1,0 +1,13 @@
+
+{
+  "name": "MILI",
+  "symbol": "MILI",
+  "decimals": 9,
+  "description": "MILI is a community-driven token on TON. Built for the Miligram ecosystem - fair, transparent, and powered by the community.",
+  "image": "https://raw.githubusercontent.com/explorerweb3labs/Mili/main/Mili-Logo.png",
+  "social_links": [
+    "https://t.me/MiligramNews",
+    "https://t.me/milicommunity",
+    "https://t.me/MiliGrowBot"
+  ]
+}
