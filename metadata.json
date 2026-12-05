@@ -1,6 +1,6 @@
-
 {
-  "name": "MILI",
+  "address": "0:db76e8bac3c16fb8cddff03e42b4d15ec564da10e7b324840ecb31b813546d13",
+  "name": "Miligram",
   "symbol": "MILI",
   "decimals": 9,
   "description": "MILI is a community-driven token on TON. Built for the Miligram ecosystem - fair, transparent, and powered by the community.",
@@ -9,5 +9,8 @@
     "https://t.me/MiligramNews",
     "https://t.me/milicommunity",
     "https://t.me/MiliGrowBot"
+  ],
+  "websites": [
+    "https://mili-grow-bot.netlify.app"
   ]
 }
